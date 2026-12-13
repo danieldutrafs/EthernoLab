@@ -198,3 +198,191 @@ body {
     mix-blend-mode: lighten;
     display: block;
 }
+
+.container-modelo {
+    padding: 36px 25px;
+    border-top: 1px solid var(--borda-sutil);
+}
+
+.topo-modelos {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.topo-modelos span {
+    align-self: center;
+    color: var(--destaque-bege);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.topo-modelos span::before,
+.topo-modelos span::after {
+    content: "";
+    width: 34px;
+    height: 1px;
+    background-color: var(--destaque-bege);
+    opacity: 0.5;
+}
+
+.topo-modelos h2 {
+    color: var(--texto-principal);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
+.topo-modelos p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.container-card {
+    margin-top: 28px;
+    width: 100%;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--borda-sutil);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    border: 2px solid rgba(245, 243, 239, 0.08)
+}
+
+.topo-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 16px;
+}
+
+.topo-card .chamativo {
+    background-color: var(--destaque-bege);
+    color: var(--texto-escuro);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    padding: 6px 12px;
+    border-radius: 999px;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
+}
+
+.topo-card p {
+    color: rgba(197, 194, 188, 0.7);
+    font-size: 11px;
+    font-weight: 400;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.card h3{
+    color: var(--texto-principal);
+    font-size: 18px;
+    font-width: 700;
+    line-height: 1.3;
+    margin-top: 7px;
+}
+
+.card p{
+    color: var(--texto-secundario);
+    font-size: 13px;
+    line-height: 1.55;
+    margin-top: -6px;
+    text-wrap: pretty;
+}
+
+.video-card {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 12px;
+    border: 1px solid var(--borda-sutil);
+    background-color: var(--bg-principal);
+    overflow: hidden;
+}
+
+.video-card video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.tags-card {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags-card span {
+    font-size: 11px;
+    color: var(--texto-secundario);
+    background-color: rgba(245, 243, 239, 0.04);
+    border: 1px solid rgba(245, 243, 239, 0.1);
+    padding: 6px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.tags-card span b {
+    color: var(--btn-whatsapp); /* ou #10B981 */
+    font-weight: 700;
+    margin-right: 4px;
+}
+
+.acoes-card{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.btn-modelo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 13px 16px;
+    background-color: var(--btn-whatsapp);
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-modelo:hover {
+    background-color: var(--btn-whatsapp-hover);
+}
+
+.link-ao-vivo {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px 0;
+    color: var(--texto-secundario);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.link-ao-vivo:hover {
+    color: var(--destaque-bege);
+    text-decoration: underline;
+}
