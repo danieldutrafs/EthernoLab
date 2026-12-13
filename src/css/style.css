@@ -1,0 +1,200 @@
+:root {
+    /* Fundos */
+    --bg-principal: #242629;
+    /* Carvão escuro (fundo principal) */
+    --bg-card: #2E3135;
+    /* Cinza levemente mais claro (para cards e caixas) */
+    --bg-claro: #F5F3EF;
+    /* Off-white (caso queira uma seção clara invertida) */
+
+    /* Textos */
+    --texto-principal: #F5F3EF;
+    /* Off-white (títulos e textos principais) */
+    --texto-secundario: #C5C2BC;
+    /* Cinza claro quente (subtítulos e parágrafos) */
+    --texto-escuro: #242629;
+    /* Carvão escuro (para texto dentro de botões claros) */
+
+    /* Destaques e Botões */
+    --destaque-bege: #D8C3A5;
+    /* Bege areia (detalhes, selos e bordas) */
+    --btn-whatsapp: #10B981;
+    /* Verde esmeralda (botão principal de ação) */
+    --btn-whatsapp-hover: #059669;
+    /* Verde mais escuro ao passar o mouse */
+
+    /* Bordas e Divisórias */
+    --borda-sutil: rgba(245, 243, 239, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 100%;
+    background-color: #242629;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+
+.nav-menu {
+    display: none;
+}
+
+.cabecalho {
+    border-bottom: 2px solid var(--borda-sutil);
+}
+
+.container-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--texto-principal);
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.img-logo {
+    width: 45px;
+    height: auto;
+    display: block;
+}
+
+.header-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hamburger-btn {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 32px;
+    height: 32px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.hamburger-line {
+    display: block;
+    width: 100%;
+    height: 3px;
+    gap: 12px;
+    background-color: var(--destaque-bege);
+}
+
+.container-hero {
+    padding: 25px;
+    background: radial-gradient(circle at 15% 10%, rgba(216, 195, 165, 0.09) 0%, transparent 55%);
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.hero span {
+    color: var(--destaque-bege);
+    background-color: rgba(216, 195, 165, 0.08);
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(216, 195, 165, 0.25);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    color: var(--texto-principal);
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+}
+
+.hero h1 strong {
+    color: var(--destaque-bege);
+}
+
+.hero p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.btn-cta {
+    text-decoration: none;
+    background-color: var(--btn-whatsapp-hover);
+    color: #FFFFFFFF;
+    padding: 10px 24px;
+    border-radius: 16px;
+    font-weight: 700;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    box-shadow: 0 8px 24px rgba(16, 185, 129, 0.22);
+}
+
+.vitrine-hero {
+    width: 100%;
+    margin-top: 12px;
+    border-radius: 14px;
+    border: 1px solid var(--borda-sutil);
+    background: radial-gradient(circle at 50% 45%, rgba(216, 195, 165, 0.14) 0%, rgba(46, 49, 53, 0.85) 70%);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    overflow: hidden;
+}
+
+.vitrine-barra {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--borda-sutil);
+    background-color: rgba(36, 38, 41, 0.65);
+    text-align: center;
+}
+
+.vitrine-pontos {
+    display: flex;
+    gap: 5px;
+}
+
+.vitrine-titulo {
+    font-size: 12px;
+    color: var(--texto-secundario);
+    font-weight: 500;
+}
+
+.video-topo {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    padding: 10px 8px 6px;
+}
+
+.video-topo video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.06);
+    clip-path: inset(3% 3% 3% 3%);
+    mix-blend-mode: lighten;
+    display: block;
+}
